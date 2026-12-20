@@ -1,0 +1,170 @@
+[gd_scene format=3 uid="uid://t3x3qgkog8cb"]
+
+[ext_resource type="Texture2D" uid="uid://f1qh67233i46" path="res://TWO-MIND-ONE-MACHINE/assets/UI/windrise-background.png" id="1_rtw2f"]
+[ext_resource type="FontFile" uid="uid://dc04v0tmqpwnb" path="res://TWO-MIND-ONE-MACHINE/assets/fonts/MiniCard.ttf" id="2_oa1go"]
+[ext_resource type="Texture2D" uid="uid://bs42jvjmlogai" path="res://TWO-MIND-ONE-MACHINE/assets/UI/TWO MIND ONE MACHINE.png" id="3_tbmy8"]
+[ext_resource type="Texture2D" uid="uid://bw86th2mmtu1y" path="res://TWO-MIND-ONE-MACHINE/assets/UI/sami.png" id="4_jk1qb"]
+[ext_resource type="Texture2D" uid="uid://cnmt44ttbfkub" path="res://TWO-MIND-ONE-MACHINE/assets/UI/lulu.png" id="5_5dd4i"]
+[ext_resource type="PackedScene" uid="uid://ckudr8chj1kgo" path="res://TWO-MIND-ONE-MACHINE/scenes/player.tscn" id="6_rtw2f"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3syl4"]
+texture = ExtResource("1_rtw2f")
+modulate_color = Color(0.288518, 0.28851798, 0.28851798, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7vrkn"]
+bg_color = Color(0.32850966, 0.4143698, 0.16190153, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.06653985, 0.21366236, 0.05092486, 1)
+border_blend = true
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+corner_detail = 20
+shadow_size = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_glbon"]
+bg_color = Color(0.20211151, 0.25785974, 0.09075659, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.06653985, 0.21366236, 0.05092486, 1)
+border_blend = true
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+corner_detail = 20
+shadow_size = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nlkkf"]
+bg_color = Color(0.04345823, 0.06575425, 0.010600428, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.06653985, 0.21366236, 0.05092486, 1)
+border_blend = true
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+corner_detail = 20
+shadow_size = 5
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_t0f0c"]
+texture = ExtResource("4_jk1qb")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1s7hy"]
+texture = ExtResource("5_5dd4i")
+
+[node name="MainMenu" type="Control" unique_id=231697426]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_top = -3.0
+offset_right = 3.0
+offset_bottom = -3.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="." unique_id=2080097453]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_bottom = 7.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_3syl4")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1106066496]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -196.0
+offset_top = -55.0
+offset_right = 204.5
+offset_bottom = 211.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 10
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=1290015770]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_oa1go")
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxFlat_7vrkn")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_glbon")
+theme_override_styles/hover = SubResource("StyleBoxFlat_nlkkf")
+text = "START GAME"
+
+[node name="Button2" type="Button" parent="VBoxContainer" unique_id=1758381180]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_oa1go")
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxFlat_7vrkn")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_glbon")
+theme_override_styles/hover = SubResource("StyleBoxFlat_nlkkf")
+text = "OPTIONS"
+
+[node name="Button3" type="Button" parent="VBoxContainer" unique_id=1208364329]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_oa1go")
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxFlat_7vrkn")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_glbon")
+theme_override_styles/hover = SubResource("StyleBoxFlat_nlkkf")
+text = "CREDIT"
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1191210787]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -455.5
+offset_right = 455.5
+offset_bottom = 297.0
+grow_horizontal = 2
+texture = ExtResource("3_tbmy8")
+expand_mode = 3
+
+[node name="Panel2" type="Panel" parent="." unique_id=732691065]
+layout_mode = 0
+offset_left = 35.999985
+offset_top = 377.0
+offset_right = 336.0
+offset_bottom = 659.0
+rotation = 0.67595595
+theme_override_styles/panel = SubResource("StyleBoxTexture_t0f0c")
+
+[node name="Panel3" type="Panel" parent="." unique_id=1138949290]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.017
+offset_left = 1093.0
+offset_top = 233.0
+offset_right = 1294.416
+offset_bottom = 467.0
+grow_horizontal = 0
+rotation = -2.4194925
+theme_override_styles/panel = SubResource("StyleBoxTexture_1s7hy")
+
+[node name="Player" parent="." unique_id=1042683730 instance=ExtResource("6_rtw2f")]
+position = Vector2(584, 342)

@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://ci24ap2nqe8no"]
+
+[ext_resource type="Texture2D" uid="uid://bw86th2mmtu1y" path="res://TWO-MIND-ONE-MACHINE/assets/UI/sami.png" id="1_1xoho"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8xbdh"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_1xoho")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_3syl4"]
+radius = 705.3127
+
+[node name="Sami" type="CharacterBody2D" unique_id=104300589]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=712991438]
+sprite_frames = SubResource("SpriteFrames_8xbdh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1330072177]
+position = Vector2(13, 42)
+shape = SubResource("CircleShape2D_3syl4")

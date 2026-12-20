@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://bc0jx0e2q5s5e"]
+
+[ext_resource type="Texture2D" uid="uid://cnmt44ttbfkub" path="res://TWO-MIND-ONE-MACHINE/assets/UI/lulu.png" id="1_l7d80"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3syl4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_l7d80")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_t0f0c"]
+radius = 134.0597
+
+[node name="lulu" type="CharacterBody2D" unique_id=2009133277]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=681342734]
+position = Vector2(13.000001, -163)
+scale = Vector2(0.65500003, 0.66833335)
+sprite_frames = SubResource("SpriteFrames_3syl4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1455961139]
+position = Vector2(20, -120)
+shape = SubResource("CircleShape2D_t0f0c")
